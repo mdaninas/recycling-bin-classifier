@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Dataset Kaggle — terlalu besar untuk repo
+data/
+garbage-classification/
+checkpoints/
+*.log
+training_*.txt
+*_log.txt

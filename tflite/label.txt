@@ -1,0 +1,6 @@
+kaca
+kertas
+logam
+organik
+plastik
+residu

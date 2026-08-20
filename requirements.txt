@@ -1,0 +1,10 @@
+tensorflow>=2.15.0,<2.16.0
+tensorflowjs>=4.14.0,<4.22.0
+numpy>=1.24.0,<2.0.0
+pandas
+matplotlib
+seaborn
+pillow
+scikit-learn
+jupyter
+kaggle
